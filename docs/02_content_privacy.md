@@ -12,6 +12,8 @@ All essential text exists in three languages (kk / ru / en) in `src/assets/js/i1
 | Activities (swimming, football, boxing, travel, YouTube) | kk, ru, en | Author | Author |
 | Projects text (Qazaq Rent, YouTube videos) | kk, ru, en | Author's description | Author |
 | Plans text | kk, ru, en | Author | Author |
+| Inspiration story (3 scenes) | kk, ru, en | Author's own words, wording by Claude | Author |
+| Photo of the actor Al Pacino `src/assets/img/pacino.jpg` | n/a | Image supplied by the author; original source and licence TO BE CONFIRMED by the author (see LICENSES.md) | Unknown / copyright holder of the photo |
 | Portrait photo `src/assets/img/portrait.jpg` | n/a | Photo taken by a friend/relative, supplied by the author | Author (confirm photographer's permission) |
 | Icons | n/a | Inline SVG drawn for this project | Author / project code |
 | Fonts | n/a | System font stack (no external fonts) | n/a |
@@ -26,7 +28,9 @@ All essential text exists in three languages (kk / ru / en) in `src/assets/js/i1
 | City Aktau | public | Coarse location only |
 | Course names | public | Required content |
 | Swimming: 2nd place, city competition 2018 (30 m); football in club "Kaspiy" 2017-2019; boxing ~1 year | public | Achievements and activities |
-| Visited countries/cities | public | Interests; no dates or addresses |
+| Visited countries/cities (Turkey: Istanbul; Russia: Moscow, Saint Petersburg; USA cities) | public | Interests; no dates or addresses |
+| Mention that the actor reminds the author of his father | public | One short sentence, no name and no personal details of the father; the author should be comfortable with it and have his father's agreement |
+| Photo of Al Pacino | public | Public figure; copyright of the photo must be checked |
 | YouTube videos, Instagram, GitHub project link | public | Author's own public profiles |
 | Email | public | Offered through a mailto button |
 | Grades, GPA, transcript | omitted | Forbidden by the assignment |
@@ -38,12 +42,14 @@ All essential text exists in three languages (kk / ru / en) in `src/assets/js/i1
 - No other person is named or shown. If the photo shows other people in the original, it is cropped to the author only.
 - The photographer's consent for the portrait must be confirmed by the author (to do before launch).
 - The two YouTube videos are the author's own.
+- The photo of Al Pacino is a third-party image: before launch the author must confirm its source and licence, or replace it with an image licensed for reuse (for example from Wikimedia Commons with its credit). Until then the risk is recorded as open.
+- The father is mentioned only in one general sentence; the author confirms that his father agrees.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 | Risk | Level | Control |
 | --- | --- | --- |
 | Oversharing | Medium | Classification above; photo EXIF/GPS removed; no exact dates of birth |
-| Copyright | Low | Own photo, own SVG icons, system fonts, own videos; every reused item in `LICENSES.md` |
+| Copyright | Medium | Own photo, own SVG icons, system fonts, own videos; the Al Pacino photo is third-party and its licence must be confirmed; every reused item in `LICENSES.md` |
 | False claims | Medium | Only author-supplied facts; "second place" stated exactly as given; no invented ranks, awards or grades |
 | Bias in generated text | Low | Neutral wording; translations reviewed by the author, especially Kazakh |
 | Account security | Medium | 2FA on GitHub and InfinityFree; no passwords in the repository or in the submission; FTP/credentials stay outside Git |
