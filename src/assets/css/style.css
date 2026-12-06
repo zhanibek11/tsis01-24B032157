@@ -380,14 +380,14 @@ html.lb-open { overflow: hidden; }
 .dashes { stroke: var(--text); stroke-opacity: .6; stroke-width: 3; stroke-dasharray: 34 30; animation: dashmove .5s linear infinite paused; }
 .body { fill: #15151c; stroke: var(--c2); stroke-width: 1.5; }
 .drive .win { fill: rgba(120,200,255,.35); stroke: none; }
-.lamp { fill: #6b6b75; transition: fill .3s; } .head { }
+.lamp { fill: #6b6b75; transition: fill .3s; }
 .tyre { fill: #0b0b0e; stroke: #444; stroke-width: 2; } .rim { fill: #9aa0b4; } .sp { stroke: #0b0b0e; stroke-width: 2; }
 .beam { fill: url(#beam); opacity: 0; transition: opacity .4s; }
 .pf { fill: rgba(200,205,220,.7); opacity: 0; }
 .wheel { animation: wspin .6s linear infinite paused; transform-box: fill-box; transform-origin: center; }
 .body-g { transition: transform .2s; }
 .car-on .hills { animation-play-state: running; } .car-on .dashes { animation-play-state: running; } .car-on .wheel { animation-play-state: running; }
-.car-on .beam { opacity: 1; } .car-on .head { fill: #fff3b0; filter: drop-shadow(0 0 6px #fff3b0); } .car-on .tail { }
+.car-on .beam { opacity: 1; } .car-on .head { fill: #fff3b0; filter: drop-shadow(0 0 6px #fff3b0); }
 .car-on .lamp.rear { fill: #ff2b3a; }
 .car-on .body-g { animation: bob .18s ease-in-out infinite alternate; }
 .car-on .pf { animation: puff 1.4s ease-out infinite; } .car-on .p2 { animation-delay: .45s; } .car-on .p3 { animation-delay: .9s; }
