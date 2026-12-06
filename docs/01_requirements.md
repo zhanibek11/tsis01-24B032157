@@ -15,7 +15,7 @@ Source of truth for IDs: `docs/requirements.csv` (FR-01..FR-13, NFR-01..NFR-08, 
 
 ## Scope
 A static, responsive, three-language personal website of Kuanysh Zhanibek (KBTU, Information Systems, year 3).
-Sections: intro, education, subjects, activities, projects, plans, contact, privacy.
+Sections: intro, education, subjects, activities, moments (photo gallery + interactive travel map), inspiration, projects, plans, contact, privacy.
 Hosting: InfinityFree free subdomain over HTTPS. No paid hosting or domain.
 
 ## Constraints
@@ -43,8 +43,10 @@ Hosting: InfinityFree free subdomain over HTTPS. No paid hosting or domain.
 | Priority | Item | Iteration |
 | --- | --- | --- |
 | 1 | FR-01, FR-02, FR-03..FR-10, all NFR except NFR-06 | 1 |
-| 2 | FR-11 remember language, FR-12 animated background, FR-13 theme toggle, NFR-06 performance | 2 |
+| 2 | FR-11 remember language, FR-12 animated background, FR-13 theme toggle, NFR-06 performance, FR-14, FR-15 | 2 |
+| 3 | FR-16 Moments gallery with lightbox and filter, FR-17 interactive travel map with photos | 3 |
 
 Iteration log (to be updated honestly after each real checkpoint with the teacher):
 - Iteration 1: baseline written on 6 Dec 2026 before code generation.
 - Iteration 2: effects and polish after the first working version. On 6 Dec 2026 the author asked for an extra "Inspiration" section (FR-14, US-10, AC-15, AC-16), more travel details (FR-15, AC-17) and a three-scene story format. Changes after teacher checkpoints: see `08_checkpoints.md` (only real events are recorded).
+- Iteration 3: on 6 Dec 2026 the author asked for a photo gallery of favourite moments and interactive elements (FR-16, FR-17, US-11, US-12, AC-18..AC-21). A first idea, a "Guess the city" quiz, was rejected by the author because the city names were already visible in the gallery captions right above it, so it had no challenge; it was replaced by an interactive travel map where each city pin opens the author's photo from that city. A fifth photo (Miami) was added. Implemented without libraries (`gallery.js`, `travelmap.js`) to keep the CSP and NFR-07. Tests T-13..T-19 in `tests.csv`.

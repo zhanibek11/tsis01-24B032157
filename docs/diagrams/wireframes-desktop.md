@@ -21,3 +21,16 @@
 |  Privacy   : short statement                                     |
 +------------------------------------------------------------------+
 ```
+
+## Update (iteration 3): Moments section, placed after Activities
+```
++------------------------------------------------------------------+
+|  Moments : [All][USA][Turkey]                                    |
+|  [photo NY] [photo Chicago] [photo LA] [photo Istanbul]  (click) |
+|  +--------------------------------------------------------+      |
+|  | Places I have been: [USA][Turkey & Russia]              |      |
+|  | (dot map with pins)  |  photo + caption + Open photo    |      |
+|  +--------------------------------------------------------+      |
++------------------------------------------------------------------+
+Lightbox: dark overlay, big photo, caption, < > arrows, X
+```

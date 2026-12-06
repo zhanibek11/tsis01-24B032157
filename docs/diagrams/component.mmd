@@ -5,11 +5,20 @@ flowchart LR
     APP[app.js navigation, theme, language]
     I18N[i18n.js kk ru en]
     BG[background.js canvas particles]
+    GAL[gallery.js filter + lightbox]
+    TM[travelmap.js USA / Turkey+Russia map]
   end
   HTML --> CSS
   HTML --> APP
   APP --> I18N
   APP --> BG
+  APP -- langchange event --> GAL
+  GAL --> I18N
+  APP -- langchange event --> TM
+  TM --> I18N
+  TM -- Open photo --> GAL
+  HTML --> TM
+  HTML --> GAL
   subgraph Hosting
     IF[InfinityFree htdocs over HTTPS]
   end

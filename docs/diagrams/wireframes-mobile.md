@@ -18,3 +18,17 @@
 +------------------+
 ```
 Language buttons stay visible in the header at 375 px; the burger button has `data-testid="menu"`.
+
+## Update (iteration 3): Moments section (375 px)
+```
+[All][USA][Turkey]
+[photo NY ][photo Chi]
+[photo LA ][photo IST]
++----------------------+
+| Places I have been   |
+| [USA][Turkey&Russia] |
+| (dot map with pins)  |
+| [photo] caption      |
+| [Open photo]         |
++----------------------+
+```

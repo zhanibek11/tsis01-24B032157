@@ -1,0 +1,254 @@
+[
+ [
+  "desktop-images",
+  "all images load (naturalWidth > 0), incl. portrait",
+  true,
+  ""
+ ],
+ [
+  "desktop-overflow",
+  "no horizontal scroll (desktop)",
+  true,
+  "scrollWidth=1280"
+ ],
+ [
+  "desktop-lang-kk",
+  "moments title + html lang = kk (desktop)",
+  true,
+  ""
+ ],
+ [
+  "desktop-lang-ru",
+  "moments title + html lang = ru (desktop)",
+  true,
+  ""
+ ],
+ [
+  "desktop-lang-en",
+  "moments title + html lang = en (desktop)",
+  true,
+  ""
+ ],
+ [
+  "desktop-filter",
+  "filters Turkey / USA / All show 1 / 4 / 5 photos",
+  true,
+  "1/4/5"
+ ],
+ [
+  "desktop-lb-open",
+  "lightbox opens (Chicago)",
+  true,
+  ""
+ ],
+ [
+  "desktop-lb-next",
+  "ArrowRight -> next photo (Los Angeles)",
+  true,
+  "Los Angeles"
+ ],
+ [
+  "desktop-lb-prev",
+  "ArrowLeft x2 -> New York",
+  true,
+  "New York"
+ ],
+ [
+  "desktop-lb-lang",
+  "open lightbox text switches to Russian",
+  true,
+  "Нью-Йорк"
+ ],
+ [
+  "desktop-lb-esc",
+  "Esc closes lightbox",
+  true,
+  ""
+ ],
+ [
+  "desktop-lb-focus",
+  "focus returns to photo button",
+  true,
+  "mom-card"
+ ],
+ [
+  "desktop-map-draw",
+  "USA map drawn: 4 photo pins + 2 grey dots",
+  true,
+  "4 pins, 2 dots"
+ ],
+ [
+  "desktop-map-miami",
+  "click Miami pin -> Miami photo and caption",
+  true,
+  "Miami"
+ ],
+ [
+  "desktop-map-eu",
+  "Turkey & Russia tab: 1 photo pin (Istanbul) + 2 grey dots",
+  true,
+  ""
+ ],
+ [
+  "desktop-map-lang",
+  "map labels and caption switch to Kazakh",
+  true,
+  "Ыстамбұл"
+ ],
+ [
+  "desktop-map-open",
+  "'Open photo' opens the viewer on Istanbul",
+  true,
+  "Istanbul"
+ ],
+ [
+  "desktop-map-kbd",
+  "keyboard: focus LA pin + Enter selects it",
+  true,
+  ""
+ ],
+ [
+  "desktop-alt",
+  "all images have alt text",
+  true,
+  "0"
+ ],
+ [
+  "desktop-csp",
+  "no CSP violations",
+  true,
+  ""
+ ],
+ [
+  "desktop-console",
+  "no console errors / failed requests / HTTP>=400",
+  true,
+  ""
+ ],
+ [
+  "mobile-images",
+  "all images load (naturalWidth > 0), incl. portrait",
+  true,
+  ""
+ ],
+ [
+  "mobile-overflow",
+  "no horizontal scroll (mobile)",
+  true,
+  "scrollWidth=375"
+ ],
+ [
+  "mobile-lang-kk",
+  "moments title + html lang = kk (mobile)",
+  true,
+  ""
+ ],
+ [
+  "mobile-lang-ru",
+  "moments title + html lang = ru (mobile)",
+  true,
+  ""
+ ],
+ [
+  "mobile-lang-en",
+  "moments title + html lang = en (mobile)",
+  true,
+  ""
+ ],
+ [
+  "mobile-filter",
+  "filters Turkey / USA / All show 1 / 4 / 5 photos",
+  true,
+  "1/4/5"
+ ],
+ [
+  "mobile-lb-open",
+  "lightbox opens (Chicago)",
+  true,
+  ""
+ ],
+ [
+  "mobile-lb-next",
+  "ArrowRight -> next photo (Los Angeles)",
+  true,
+  "Los Angeles"
+ ],
+ [
+  "mobile-lb-prev",
+  "ArrowLeft x2 -> New York",
+  true,
+  "New York"
+ ],
+ [
+  "mobile-lb-lang",
+  "open lightbox text switches to Russian",
+  true,
+  "Нью-Йорк"
+ ],
+ [
+  "mobile-lb-esc",
+  "Esc closes lightbox",
+  true,
+  ""
+ ],
+ [
+  "mobile-lb-focus",
+  "focus returns to photo button",
+  true,
+  "mom-card"
+ ],
+ [
+  "mobile-map-draw",
+  "USA map drawn: 4 photo pins + 2 grey dots",
+  true,
+  "4 pins, 2 dots"
+ ],
+ [
+  "mobile-map-miami",
+  "click Miami pin -> Miami photo and caption",
+  true,
+  "Miami"
+ ],
+ [
+  "mobile-map-eu",
+  "Turkey & Russia tab: 1 photo pin (Istanbul) + 2 grey dots",
+  true,
+  ""
+ ],
+ [
+  "mobile-map-lang",
+  "map labels and caption switch to Kazakh",
+  true,
+  "Ыстамбұл"
+ ],
+ [
+  "mobile-map-open",
+  "'Open photo' opens the viewer on Istanbul",
+  true,
+  "Istanbul"
+ ],
+ [
+  "mobile-map-kbd",
+  "keyboard: focus LA pin + Enter selects it",
+  true,
+  ""
+ ],
+ [
+  "mobile-alt",
+  "all images have alt text",
+  true,
+  "0"
+ ],
+ [
+  "mobile-csp",
+  "no CSP violations",
+  true,
+  ""
+ ],
+ [
+  "mobile-console",
+  "no console errors / failed requests / HTTP>=400",
+  true,
+  ""
+ ]
+]

@@ -1,0 +1,78 @@
+{
+ "AC-01": [
+  true,
+  "RU nav+text: Образование"
+ ],
+ "AC-03": [
+  true,
+  "KK special letters found in page text"
+ ],
+ "AC-04": [
+  true,
+  "EN text restored"
+ ],
+ "AC-02": [
+  true,
+  "KK/RU/EN visible in header"
+ ],
+ "AC-05": [
+  true,
+  "KBTU IS + both schools"
+ ],
+ "AC-06": [
+  true,
+  "21 course names, no GPA/grade pattern"
+ ],
+ "AC-07": [
+  true,
+  "4 activity cards"
+ ],
+ "AC-08": [
+  true,
+  "target=_blank rel=noopener noreferrer"
+ ],
+ "AC-09": [
+  true,
+  "mailto with subject"
+ ],
+ "AC-10": [
+  true,
+  "no phone-like number or student ID in page"
+ ],
+ "NFR-05": [
+  true,
+  "all target=_blank links have noopener"
+ ],
+ "AC-17": [
+  true,
+  "travel card"
+ ],
+ "AC-15": [
+  true,
+  "3 scenes found in kk/ru/en"
+ ],
+ "AC-16": [
+  true,
+  "alt on Pacino image"
+ ],
+ "AC-12": [
+  true,
+  "9 nav links visible in the open menu + lang buttons"
+ ],
+ "AC-11": [
+  true,
+  "scrollWidth=375"
+ ],
+ "AC-14": [
+  true,
+  "blob animationName=none (canvas: see background.js)"
+ ],
+ "AC-21-exif": [
+  true,
+  "no EXIF in moments photos"
+ ],
+ "NFR-06": [
+  true,
+  "total size of src/ = 1631 KB"
+ ]
+}
