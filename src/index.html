@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuanysh Zhanibek — Information Systems student at KBTU</title>
+<meta name="description" content="Personal website of Kuanysh Zhanibek: education at KBTU, completed courses, activities, projects and plans for a master&#x27;s degree in Europe.">
+<meta name="theme-color" content="#070b16">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; script-src 'self'; style-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><canvas id="bg-canvas"></canvas></div>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<header class="site-header" id="top">
+  <div class="bar">
+    <a class="logo" href="#intro" aria-label="Kuanysh Zhanibek"><span class="logo-mark">K</span><span class="logo-text">KZ</span></a>
+    <nav id="site-nav" class="nav" data-i18n-aria="ui.nav" aria-label="Main navigation">
+      <a href="#intro" data-i18n="nav.intro">Intro</a>
+      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+      <a href="#activities" data-i18n="nav.activities">Activities</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#plans" data-i18n="nav.plans">Plans</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="controls">
+      <div class="lang" role="group" data-i18n-aria="ui.lang" aria-label="Language">
+        <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+        <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-btn" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" id="theme-toggle" class="icon-btn" data-i18n-aria="ui.theme" aria-label="Toggle light / dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg></button>
+      <button type="button" id="menu-toggle" class="icon-btn menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="ui.menu" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="intro" class="hero" data-section="intro" aria-labelledby="hero-name">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="kicker" data-i18n="hero.kicker">Hello, I&#x27;m</p>
+      <h1 id="hero-name" class="grad" data-i18n="hero.name">Kuanysh Zhanibek</h1>
+      <p class="role" data-i18n="hero.role">Information Systems student · KBTU, year 3</p>
+      <p class="lead" data-i18n="hero.lead">I&#x27;m from Aktau. I enjoy building things for the web, travelling and sport. My goal is to continue my studies with a master&#x27;s degree in Europe.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects" data-i18n="hero.cta1">See my projects</a>
+        <a class="btn ghost" href="#contact" data-i18n="hero.cta2">Write to me</a>
+      </div>
+      <ul class="stats">
+        <li><b data-count="4">4</b><span data-i18n="stat.swim">years of swimming</span></li>
+        <li><b data-count="6">6</b><span data-i18n="stat.usa">US cities visited</span></li>
+        <li><b data-count="3">3</b><span data-i18n="stat.lang">languages on this site</span></li>
+      </ul>
+    </div>
+    <div class="hero-photo reveal" id="tilt">
+      <div class="ring"></div>
+      <img src="assets/img/portrait.jpg" width="771" height="991" alt="Portrait of Kuanysh Zhanibek sitting at a café table with a milkshake" data-i18n-alt="hero.photo" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section" data-section="education" aria-labelledby="edu-title">
+  <div class="wrap">
+    <header class="sec-head reveal"><h2 id="edu-title" data-i18n="edu.title">Education</h2><p data-i18n="edu.lead">From a school in Aktau to KBTU in Almaty.</p></header>
+    <ol class="timeline">
+      <li class="glass reveal"><span class="years" data-i18n="edu.1.years">2013 – 2019</span><h3 data-i18n="edu.1.title">Secondary School No. 10, Aktau</h3><p data-i18n="edu.1.text">My first school years. In grade 7 I transferred to a school for gifted children.</p></li>
+      <li class="glass reveal"><span class="years" data-i18n="edu.2.years">2019 – 2024</span><h3 data-i18n="edu.2.title">“Daryn” Regional Boarding School for Gifted Children</h3><p data-i18n="edu.2.text">Graduated in 2024.</p></li>
+      <li class="glass reveal now"><span class="years" data-i18n="edu.3.years">2024 – present</span><h3 data-i18n="edu.3.title">Kazakh-British Technical University (KBTU)</h3><p data-i18n="edu.3.text">Major: Information Systems, year 3.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="subjects" class="section" data-section="subjects" aria-labelledby="sub-title">
+  <div class="wrap">
+    <header class="sec-head reveal"><h2 id="sub-title" data-i18n="sub.title">Completed subjects</h2><p data-i18n="sub.lead">A selection of courses I have completed at KBTU (names only).</p></header>
+    <ul class="chips reveal" id="course-list">
+      <li>English (B2)</li>
+      <li>Information and Communication Technologies</li>
+      <li>History of Kazakhstan</li>
+      <li>Calculus I</li>
+      <li>Linear Algebra for Engineers</li>
+      <li>Programming Principles I</li>
+      <li>Discrete Structures</li>
+      <li>Calculus II</li>
+      <li>Socio-political Knowledge Module</li>
+      <li>Programming Principles II</li>
+      <li>Algorithms and Data Structures</li>
+      <li>Computer Systems Architecture</li>
+      <li>Databases</li>
+      <li>Business Kazakh (B1)</li>
+      <li>Statistics</li>
+      <li>Physical Education</li>
+      <li>Web Development</li>
+      <li>IT Infrastructure and Computer Networks</li>
+      <li>Object-Oriented Programming and Design</li>
+      <li>Responsible Digital Entrepreneurship</li>
+      <li>Professional Kazakh (C1)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="activities" class="section" data-section="activities" aria-labelledby="act-title">
+  <div class="wrap">
+    <header class="sec-head reveal"><h2 id="act-title" data-i18n="act.title">Activities &amp; achievements</h2><p data-i18n="act.lead">Sport, travel and creativity outside the classroom.</p></header>
+    <div class="grid cards">
+      <article class="glass card reveal"><span class="emoji" aria-hidden="true">🏊</span><h3 data-i18n="act.swim.t">Swimming</h3><p data-i18n="act.swim.x">Four years of training. 2nd place at the city competition in 2018 (30 m).</p></article>
+      <article class="glass card reveal"><span class="emoji" aria-hidden="true">⚽</span><h3 data-i18n="act.foot.t">Football</h3><p data-i18n="act.foot.x">Played for the club “Kaspiy” in 2017–2019.</p></article>
+      <article class="glass card reveal"><span class="emoji" aria-hidden="true">🥊</span><h3 data-i18n="act.box.t">Boxing</h3><p data-i18n="act.box.x">Trained for about a year.</p></article>
+      <article class="glass card reveal"><span class="emoji" aria-hidden="true">✈️</span><h3 data-i18n="act.trav.t">Travel</h3><p data-i18n="act.trav.x">Turkey and the USA: Miami, Los Angeles, San Francisco, New York, Chicago and Reno.</p></article>
+      <article class="glass card reveal"><span class="emoji" aria-hidden="true">🎮</span><h3 data-i18n="act.yt.t">YouTube</h3><p data-i18n="act.yt.x">I record videos about PlayStation games.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section" data-section="projects" aria-labelledby="proj-title">
+  <div class="wrap">
+    <header class="sec-head reveal"><h2 id="proj-title" data-i18n="proj.title">Projects</h2><p data-i18n="proj.lead">Things I have built and published.</p></header>
+    <div class="grid projects">
+      <article class="glass card big reveal">
+        <span class="tag" data-i18n="proj.qr.tag">Web platform</span>
+        <h3>Qazaq Rent</h3>
+        <p data-i18n="proj.qr.x">A web platform for discovering and booking unique nature stays across Kazakhstan: yurts, eco-houses, glamping sites and mountain retreats. It connects guests with local hosts.</p>
+        <a class="btn ghost" href="https://github.com/zhanibek11/project_webdev" target="_blank" rel="noopener noreferrer" data-i18n="proj.qr.link">View on GitHub</a>
+      </article>
+      <article class="glass card reveal">
+        <span class="tag" data-i18n="proj.v.tag">Video</span>
+        <h3 data-i18n="proj.v1.t">YouTube video 1</h3>
+        <p data-i18n="proj.v.x">A video about PlayStation games from my channel.</p>
+        <a class="btn ghost" href="https://youtu.be/vV2cmHMCPrM" target="_blank" rel="noopener noreferrer" data-i18n="proj.v.link">Watch on YouTube</a>
+      </article>
+      <article class="glass card reveal">
+        <span class="tag" data-i18n="proj.v.tag">Video</span>
+        <h3 data-i18n="proj.v2.t">YouTube video 2</h3>
+        <p data-i18n="proj.v.x">A video about PlayStation games from my channel.</p>
+        <a class="btn ghost" href="https://youtu.be/L6pC31zDe-I" target="_blank" rel="noopener noreferrer" data-i18n="proj.v.link">Watch on YouTube</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="section" data-section="plans" aria-labelledby="plan-title">
+  <div class="wrap">
+    <header class="sec-head reveal"><h2 id="plan-title" data-i18n="plan.title">Plans</h2><p data-i18n="plan.lead">I plan to continue my studies with a master&#x27;s degree in Europe. My shortlist of countries:</p></header>
+    <div class="plans-grid">
+      <ul class="dest reveal" id="dest-list">
+        <li class="glass" data-city="rome"><span class="pin p0"></span><div><h3 data-i18n="country.italy">Italy</h3><p data-i18n="city.rome">Rome</p></div></li>
+        <li class="glass" data-city="prague"><span class="pin p1"></span><div><h3 data-i18n="country.czechia">Czechia</h3><p data-i18n="city.prague">Prague</p></div></li>
+        <li class="glass" data-city="budapest"><span class="pin p2"></span><div><h3 data-i18n="country.hungary">Hungary</h3><p data-i18n="city.budapest">Budapest</p></div></li>
+      </ul>
+      <figure class="map-wrap glass reveal">
+        <div id="map" role="img" data-i18n-aria="plan.map.aria" aria-label="Illustrative map of Europe highlighting Rome in Italy, Prague in Czechia and Budapest in Hungary"></div>
+        <figcaption data-i18n="plan.map.note">Illustration, not to scale. The cities are the capitals of the countries.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section" data-section="contact" aria-labelledby="con-title">
+  <div class="wrap">
+    <div class="glass contact reveal">
+      <h2 id="con-title" data-i18n="con.title">Contact</h2>
+      <p data-i18n="con.lead">Want to talk about studies, projects or travel? Write to me.</p>
+      <div class="cta center">
+        <a class="btn primary" href="mailto:janibekk042@gmail.com?subject=Hello%20from%20your%20website" data-i18n="con.email">Write me an email</a>
+        <a class="btn ghost" href="https://www.instagram.com/qarubaiuly/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="btn ghost" href="https://github.com/zhanibek11" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn ghost" href="https://youtu.be/vV2cmHMCPrM" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" class="section small" data-section="privacy" aria-labelledby="priv-title">
+  <div class="wrap narrow">
+    <h2 id="priv-title" data-i18n="priv.title">Privacy</h2>
+    <p class="muted" data-i18n="priv.text">This website has no forms, cookies or trackers. Your language and theme choice are stored only in your own browser. I do not publish my date of birth, phone number, home address, grades or documents.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <span data-i18n="foot.rights">© 2026 Kuanysh Zhanibek</span>
+    <span class="muted" data-i18n="foot.made">Built with AI assistance (Claude) and reviewed by the author.</span>
+    <a href="#top" data-i18n="ui.top">Back to top</a>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/background.js"></script>
+<script src="assets/js/map.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
