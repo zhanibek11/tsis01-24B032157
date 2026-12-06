@@ -1,0 +1,51 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh / Russian / English on every main page,high,1
+FR-02,FR,,Switching language updates all visible text and the html lang attribute (kk / ru / en),high,1
+FR-03,FR,,Intro section with name and photo and a short personal statement,high,1
+FR-04,FR,,Education section: KBTU (Information Systems) and previous schools (Daryn and School No. 10 Aktau),high,1
+FR-05,FR,,Subjects section lists completed KBTU courses by name only without grades,high,1
+FR-06,FR,,Activities section: swimming and football and boxing and travel and YouTube,medium,1
+FR-07,FR,,Projects section links to the Qazaq Rent project and to the YouTube videos,medium,1
+FR-08,FR,,Plans section describes the intention to study a master's degree in Europe,medium,1
+FR-09,FR,,Contact section offers an email button and social links without showing phone or address,high,1
+FR-10,FR,,Privacy section explains which data is published and which is omitted,high,1
+FR-11,FR,,Chosen language is remembered between visits with a safe fallback,low,2
+FR-12,FR,,Animated live background that respects the reduced-motion setting,low,2
+FR-13,FR,,Light and dark theme toggle,low,2
+FR-14,FR,,Inspiration section: personal story about the favourite actor Al Pacino with a portrait photo,medium,2
+FR-15,FR,,Activities section lists visited places: Turkey (Istanbul) and Russia (Moscow and Saint Petersburg) and the USA cities,medium,2
+NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px width and usable on desktop,high,1
+NFR-02,NFR,,Usability: language can be changed in one click and all sections reachable from the navigation,high,1
+NFR-03,NFR,,Accessibility: alt text on all images and keyboard operable controls and sufficient contrast and reduced-motion support,high,1
+NFR-04,NFR,,Privacy: no date of birth or phone or home address or grades or student ID or documents on the site,high,1
+NFR-05,NFR,,Security: HTTPS only and no secrets in the repository and external links use rel=noopener noreferrer,high,1
+NFR-06,NFR,,Performance: total page weight under 2 MB and no blocking third-party scripts,medium,2
+NFR-07,NFR,,Maintainability: translations separated from markup and CSS and JS in separate files and no unused dependencies,medium,1
+NFR-08,NFR,,Encoding: UTF-8 and Kazakh letters render correctly on the deployed site,high,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian so that I understand it in my language,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then the visible text is in Russian",high,1
+AC-02,AC,US-01,"Given any section of the page, When I look at the header, Then the KK / RU / EN buttons are visible or reachable through the menu",high,1
+US-02,US,FR-01,As a Kazakh-speaking visitor I want to read the site in Kazakh,high,1
+AC-03,AC,US-02,"Given the home page, When I select KK, Then the text is in Kazakh and special letters are displayed correctly",high,1
+US-03,US,FR-01,As an international visitor I want to read the site in English,high,1
+AC-04,AC,US-03,"Given the home page in another language, When I select EN, Then the text is in English",high,1
+US-04,US,FR-04,As a recruiter I want to see education and courses so that I can judge the background,high,1
+AC-05,AC,US-04,"Given the education section, When I read it, Then KBTU Information Systems and both schools are shown",high,1
+AC-06,AC,US-04,"Given the subjects section, When I read it, Then course names are listed and no grades or GPA appear",high,1
+US-05,US,FR-06,As a visitor I want to see activities and projects so that I can get to know the author,medium,1
+AC-07,AC,US-05,"Given the activities section, When I read it, Then swimming and football and boxing and travel are described",medium,1
+AC-08,AC,US-05,"Given the projects section, When I click the Qazaq Rent link, Then the GitHub repository opens in a new tab with rel noopener",medium,1
+US-06,US,FR-09,As a visitor I want a safe way to contact the author,high,1
+AC-09,AC,US-06,"Given the contact section, When I press the email button, Then my mail client opens with a prepared message",high,1
+AC-10,AC,US-06,"Given the privacy section, When I read the site, Then no phone number or home address or date of birth is displayed",high,1
+US-07,US,NFR-01,As a mobile visitor I want a layout that fits a small screen,high,1
+AC-11,AC,US-07,"Given a 375 px wide screen, When I scroll the page, Then there is no horizontal scrolling",high,1
+AC-12,AC,US-07,"Given a 375 px wide screen, When I open the menu button, Then all section links and language buttons are available",high,1
+US-08,US,FR-02,As a screen-reader user I want the page language to be declared correctly,high,1
+AC-13,AC,US-08,"Given the page in Kazakh, When I inspect the html element, Then lang equals kk (and ru / en for the other languages)",high,1
+US-09,US,FR-12,As a motion-sensitive visitor I want animations reduced,medium,2
+AC-14,AC,US-09,"Given prefers-reduced-motion is enabled, When the page loads, Then the background animation is static",medium,2
+US-10,US,FR-14,As a visitor I want to read why the author is inspired by Al Pacino so that I understand his personality,medium,2
+AC-15,AC,US-10,"Given the inspiration section, When I select KK or RU or EN, Then the story (three scenes) and the photo caption are shown in that language",medium,2
+AC-16,AC,US-10,"Given the inspiration section, When the page loads, Then the portrait has alt text and no horizontal scrolling appears at 375 px",medium,2
+AC-17,AC,US-05,"Given the activities section, When I read the travel card, Then Istanbul and Moscow and Saint Petersburg are mentioned",medium,2

@@ -47,4 +47,4 @@ Hosting: InfinityFree free subdomain over HTTPS. No paid hosting or domain.
 
 Iteration log (to be updated honestly after each real checkpoint with the teacher):
 - Iteration 1: baseline written on 6 Dec 2026 before code generation.
-- Iteration 2: effects and polish after the first working version. Changes after teacher checkpoints: see `08_checkpoints.md` (only real events are recorded).
+- Iteration 2: effects and polish after the first working version. On 6 Dec 2026 the author asked for an extra "Inspiration" section (FR-14, US-10, AC-15, AC-16), more travel details (FR-15, AC-17) and a three-scene story format. Changes after teacher checkpoints: see `08_checkpoints.md` (only real events are recorded).
