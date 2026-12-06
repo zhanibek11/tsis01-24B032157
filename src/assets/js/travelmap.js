@@ -16,7 +16,7 @@
   var REGIONS = {
     usa: { lon0: -126, lon1: -66, lat0: 24, lat1: 50, W: 480, H: 262, step: 6, land: [USA], water: [],
       cities: [
-        { id: "sf", lon: -122.42, lat: 37.77, dx: 10, dy: 17, a: "start" },
+        { id: "sf", lon: -122.42, lat: 37.77, dx: 10, dy: 17, a: "start", photo: true },
         { id: "reno", lon: -119.81, lat: 39.53, dx: 11, dy: -8, a: "start" },
         { id: "la", lon: -118.24, lat: 34.05, dx: 12, dy: 15, a: "start", photo: true },
         { id: "chicago", lon: -87.63, lat: 41.88, dx: -12, dy: -9, a: "end", photo: true },
