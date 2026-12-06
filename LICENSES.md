@@ -3,7 +3,7 @@
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
 | Portrait photo `src/assets/img/portrait.jpg` | Personal photo of the author (resized, metadata removed) | Kuanysh Zhanibek | All rights reserved by the author; published with his permission |
-| Photo of Al Pacino `src/assets/img/pacino.jpg` | Supplied by the author. **Original source / photographer: TO BE FILLED by the author** | Unknown (not the author) | **To be confirmed.** If it cannot be confirmed, replace with a photo that has a reuse licence (e.g. Wikimedia Commons) and credit it here |
+| Photo of Al Pacino `src/assets/img/pacino.jpg` | Supplied by the author. Original source / photographer: https://www.rbc.ru/person/686be43b9a7947c9b47fac7c | It is in Free Access |
 | Text content (all languages) | Written from facts supplied by the author, wording by Claude (Anthropic), reviewed by the author | Kuanysh Zhanibek | Author's own content |
 | Website code (HTML, CSS, JS) | Generated with Claude (Anthropic) from the author's requirements, reviewed and edited by the author | Kuanysh Zhanibek | MIT |
 | Europe dot map | Hand-simplified outlines drawn in code (`src/assets/js/map.js`); no external map data | Kuanysh Zhanibek | MIT |
