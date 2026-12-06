@@ -91,12 +91,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
-@media (max-width: 1039px) {
+@media (max-width: 1279px) {
   .nav { position: absolute; left: 12px; right: 12px; top: 70px; display: grid; gap: 2px; padding: 10px; border-radius: 18px; background: color-mix(in srgb, var(--bg) 92%, transparent); border: 1px solid var(--glass-b); box-shadow: var(--shadow); visibility: hidden; opacity: 0; transform: translateY(-8px); transition: opacity .2s, transform .2s, visibility .2s; margin: 0; }
   .nav.open { visibility: visible; opacity: 1; transform: none; }
   .nav a { padding: 12px 14px; border-radius: 12px; }
 }
-@media (min-width: 1040px) {
+@media (min-width: 1280px) {
   .nav { display: flex; }
   .menu-btn { display: none; }
   .controls { margin-left: 0; }
@@ -327,3 +327,79 @@ html.lb-open { overflow: hidden; }
 .tm-panel h4 { font-size: 1.3rem; }
 .tm-panel figcaption p:nth-of-type(2) { color: var(--muted); }
 .mom-item[data-city="miami"] img { object-position: 50% 38%; }
+
+/* ===== Contact helpers ===== */
+.mail-status { min-height: 1.5em; color: var(--c2); font-weight: 600; font-size: .95rem; }
+
+/* ===== My first car ===== */
+.car-grid { display: grid; gap: 22px; }
+@media (min-width: 900px) { .car-grid { grid-template-columns: 1fr 1fr; align-items: start; } }
+.car-side { display: grid; gap: 22px; }
+.car-photo { position: relative; margin: 0; overflow: hidden; }
+.car-photo img { width: 100%; height: auto; aspect-ratio: 900 / 975; object-fit: cover; }
+.car-tag { position: absolute; left: 14px; top: 14px; background: rgba(4,6,14,.7); color: #fff; border-color: #fff; }
+.tail { position: absolute; width: 12%; height: 8%; border-radius: 50%; background: radial-gradient(circle, rgba(255,40,40,.95) 0, rgba(255,40,40,0) 70%); opacity: 0; transition: opacity .4s; mix-blend-mode: screen; pointer-events: none; }
+.tl { left: 19%; top: 61%; } .tr { left: 67%; top: 62%; }
+.exh { position: absolute; bottom: 10%; width: 9%; height: 9%; border-radius: 50%; background: radial-gradient(circle, rgba(220,220,225,.85), rgba(220,220,225,0) 70%); opacity: 0; filter: blur(3px); pointer-events: none; }
+.el { left: 21%; } .er { left: 66%; }
+.car-on .tail { opacity: 1; animation: tailpulse 1.1s ease-in-out infinite alternate; }
+.car-on .exh { animation: exhaust 1.6s ease-out infinite; }
+.car-on .er { animation-delay: .5s; }
+.car-on .car-photo img { animation: shake .12s linear infinite; }
+.car-rev .car-photo img { animation-duration: .06s; }
+@keyframes tailpulse { to { opacity: .55; } }
+@keyframes exhaust { 0% { opacity: .0; transform: translate(0,0) scale(.5); } 20% { opacity: .8; } 100% { opacity: 0; transform: translate(-14px,-34px) scale(2.4); } }
+@keyframes shake { 0% { transform: translate(0,0); } 25% { transform: translate(.8px,-.6px); } 50% { transform: translate(-.6px,.8px); } 75% { transform: translate(.6px,.4px); } 100% { transform: translate(0,0); } }
+.car-info, .car-dash { padding: clamp(18px, 3vw, 28px); display: grid; gap: 14px; }
+.price { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; color: var(--muted); }
+.price b { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1; background: linear-gradient(135deg, var(--c2), var(--c3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0; }
+.specs div { padding: 10px 14px; border-radius: 14px; background: var(--glass); border: 1px solid var(--glass-b); }
+.specs dt { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
+.specs dd { margin: 2px 0 0; font-weight: 700; }
+.note { font-size: .82rem; }
+.car-dash h3 { font-size: 1.2rem; }
+.dash-row { display: grid; gap: 18px; align-items: center; }
+@media (min-width: 520px) { .dash-row { grid-template-columns: 200px 1fr; } }
+.tach-wrap { position: relative; width: 200px; max-width: 100%; margin-inline: auto; }
+.tach { width: 100%; height: auto; display: block; border-radius: 50%; background: radial-gradient(circle at 50% 45%, rgba(255,255,255,.08), rgba(0,0,0,.35)); border: 1px solid var(--glass-b); }
+.tk { stroke: var(--muted); stroke-width: 1; } .tk.major { stroke: var(--text); stroke-width: 2; } .tk.red { stroke: #ff4d5e; }
+.tn { fill: var(--text); font: 700 9px var(--font); }
+.nd { stroke: #ff4d5e; stroke-width: 2.6; stroke-linecap: round; }
+#needle { transform-box: view-box; transform-origin: 100px 100px; transform: rotate(-120deg); }
+.hub { fill: var(--text); }
+.tach-unit { position: absolute; left: 0; right: 0; bottom: 14%; text-align: center; font-size: .66rem; color: var(--muted); letter-spacing: .06em; }
+.dash-ctl { display: grid; gap: 10px; justify-items: start; }
+.dash-ctl .btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; }
+.state { color: var(--c2); font-weight: 700; }
+.road { margin-top: 22px; overflow: hidden; padding: 0; }
+.drive { width: 100%; height: auto; display: block; max-height: 220px; }
+.hills polyline { fill: color-mix(in srgb, var(--c1) 22%, transparent); stroke: none; }
+.hills { animation: scroll 24s linear infinite paused; }
+.ground { stroke: var(--line); stroke-width: 2; }
+.dashes { stroke: var(--text); stroke-opacity: .6; stroke-width: 3; stroke-dasharray: 34 30; animation: dashmove .5s linear infinite paused; }
+.body { fill: #15151c; stroke: var(--c2); stroke-width: 1.5; }
+.drive .win { fill: rgba(120,200,255,.35); stroke: none; }
+.lamp { fill: #6b6b75; transition: fill .3s; } .head { }
+.tyre { fill: #0b0b0e; stroke: #444; stroke-width: 2; } .rim { fill: #9aa0b4; } .sp { stroke: #0b0b0e; stroke-width: 2; }
+.beam { fill: url(#beam); opacity: 0; transition: opacity .4s; }
+.pf { fill: rgba(200,205,220,.7); opacity: 0; }
+.wheel { animation: wspin .6s linear infinite paused; transform-box: fill-box; transform-origin: center; }
+.body-g { transition: transform .2s; }
+.car-on .hills { animation-play-state: running; } .car-on .dashes { animation-play-state: running; } .car-on .wheel { animation-play-state: running; }
+.car-on .beam { opacity: 1; } .car-on .head { fill: #fff3b0; filter: drop-shadow(0 0 6px #fff3b0); } .car-on .tail { }
+.car-on .lamp.rear { fill: #ff2b3a; }
+.car-on .body-g { animation: bob .18s ease-in-out infinite alternate; }
+.car-on .pf { animation: puff 1.4s ease-out infinite; } .car-on .p2 { animation-delay: .45s; } .car-on .p3 { animation-delay: .9s; }
+.car-rev .wheel { animation-duration: .18s; } .car-rev .dashes { animation-duration: .18s; } .car-rev .hills { animation-duration: 9s; }
+@keyframes wspin { to { transform: rotate(360deg); } }
+@keyframes dashmove { to { stroke-dashoffset: -64; } }
+@keyframes scroll { to { transform: translateX(-900px); } }
+@keyframes bob { to { transform: translate(280px, 1px); } }
+@keyframes puff { 0% { opacity: .0; transform: translate(0,0) scale(.6); } 15% { opacity: .75; } 100% { opacity: 0; transform: translate(-70px,-22px) scale(2.4); } }
+@media (prefers-reduced-motion: reduce) { .car-on .beam { opacity: 1; } }
+
+/* nav: keep labels on one line (10 links) */
+.nav a { white-space: nowrap; }
+@media (min-width: 1280px) and (max-width: 1439px) { .nav a { padding-inline: 7px; font-size: .86rem; } .logo-text { display: none; } }
+@media (min-width: 1440px) { .nav a { padding-inline: 9px; font-size: .9rem; } }
