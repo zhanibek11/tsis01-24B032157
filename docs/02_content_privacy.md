@@ -1,0 +1,53 @@
+# Content, privacy and ethics
+
+## Content inventory (kk, ru, en)
+All essential text exists in three languages (kk / ru / en) in `src/assets/js/i18n.js`.
+
+| Item | Languages | Source | Owner |
+| --- | --- | --- | --- |
+| Name: Kuanysh Zhanibek / Куаныш Жанибек / Қуаныш Жәнібек | kk, ru, en | Author | Author |
+| Intro text | kk, ru, en | Written by the author's facts with Claude's wording help; reviewed by the author | Author |
+| Education text (KBTU, Daryn, School No. 10) | kk, ru, en | Author | Author |
+| Course names (no grades) | kk, ru, en | Author's KBTU transcript (names only) | Author |
+| Activities (swimming, football, boxing, travel, YouTube) | kk, ru, en | Author | Author |
+| Projects text (Qazaq Rent, YouTube videos) | kk, ru, en | Author's description | Author |
+| Plans text | kk, ru, en | Author | Author |
+| Portrait photo `src/assets/img/portrait.jpg` | n/a | Photo taken by a friend/relative, supplied by the author | Author (confirm photographer's permission) |
+| Icons | n/a | Inline SVG drawn for this project | Author / project code |
+| Fonts | n/a | System font stack (no external fonts) | n/a |
+
+## Public / private / omitted
+| Detail | Class | Reason |
+| --- | --- | --- |
+| Full name in three languages | public | Needed for identity of the site |
+| Portrait photo (metadata removed) | public | Chosen by the author, ordinary setting |
+| KBTU, Information Systems, year 3 | public | Required content |
+| Daryn school (graduated 2024), School No. 10 Aktau (2013-2019) | public | Required content |
+| City Aktau | public | Coarse location only |
+| Course names | public | Required content |
+| Swimming: 2nd place, city competition 2018 (30 m); football in club "Kaspiy" 2017-2019; boxing ~1 year | public | Achievements and activities |
+| Visited countries/cities | public | Interests; no dates or addresses |
+| YouTube videos, Instagram, GitHub project link | public | Author's own public profiles |
+| Email | public | Offered through a mailto button |
+| Grades, GPA, transcript | omitted | Forbidden by the assignment |
+| Date of birth, student ID | omitted | Personal identifiers |
+| Phone, home address | omitted | Forbidden by the assignment |
+| Hosting/GitHub credentials | private | Never in the repository |
+
+## Permissions
+- No other person is named or shown. If the photo shows other people in the original, it is cropped to the author only.
+- The photographer's consent for the portrait must be confirmed by the author (to do before launch).
+- The two YouTube videos are the author's own.
+
+## Risk assessment: oversharing, copyright, false claims, bias, account security
+| Risk | Level | Control |
+| --- | --- | --- |
+| Oversharing | Medium | Classification above; photo EXIF/GPS removed; no exact dates of birth |
+| Copyright | Low | Own photo, own SVG icons, system fonts, own videos; every reused item in `LICENSES.md` |
+| False claims | Medium | Only author-supplied facts; "second place" stated exactly as given; no invented ranks, awards or grades |
+| Bias in generated text | Low | Neutral wording; translations reviewed by the author, especially Kazakh |
+| Account security | Medium | 2FA on GitHub and InfinityFree; no passwords in the repository or in the submission; FTP/credentials stay outside Git |
+| Spam via public email | Low | Email only behind a mailto button; no address in the visible text |
+
+## Contact method
+A "Write to me" button with `mailto:` and links to Instagram, YouTube and GitHub. No contact form and no storage of visitor data, so no personal data of visitors is processed.
