@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/zhanibek11/tsis01-24B032157
+Vibe platform project: Claude (claude.ai) chat conversation; no shareable project link. Full prompts and responses are in the ai/ folder.

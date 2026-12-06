@@ -36,7 +36,7 @@ US-05,US,FR-06,As a visitor I want to see activities and projects so that I can 
 AC-07,AC,US-05,"Given the activities section, When I read it, Then swimming and football and boxing and travel are described",medium,1
 AC-08,AC,US-05,"Given the projects section, When I click the Qazaq Rent link, Then the GitHub repository opens in a new tab with rel noopener",medium,1
 US-06,US,FR-09,As a visitor I want a safe way to contact the author,high,1
-AC-09,AC,US-06,"Given the contact section, When I press the email button, Then an email draft opens in web mail in a new tab (a mail app link and a copy-address button are the fallbacks)",high,1
+AC-09,AC,US-06,"Given the contact section, When I press the email button, Then an email draft opens in web mail in a new tab (a mail-app link and a copy-address button are the fallbacks)",high,1
 AC-10,AC,US-06,"Given the privacy section, When I read the site, Then no phone number or home address or date of birth is displayed",high,1
 US-07,US,NFR-01,As a mobile visitor I want a layout that fits a small screen,high,1
 AC-11,AC,US-07,"Given a 375 px wide screen, When I scroll the page, Then there is no horizontal scrolling",high,1
@@ -49,11 +49,19 @@ US-10,US,FR-14,As a visitor I want to read why the author is inspired by Al Paci
 AC-15,AC,US-10,"Given the inspiration section, When I select KK or RU or EN, Then the story (three scenes) and the photo caption are shown in that language",medium,2
 AC-16,AC,US-10,"Given the inspiration section, When the page loads, Then the portrait has alt text and no horizontal scrolling appears at 375 px",medium,2
 AC-17,AC,US-05,"Given the activities section, When I read the travel card, Then Istanbul and Moscow and Saint Petersburg are mentioned",medium,2
-FR-16,FR,,Car section: story of the first car (Mercedes-Benz E550) with photo and factory specifications and an engine simulator with synthesised sound,medium,2
-FR-17,FR,,Contact works without an installed mail client: web mail link and copy-address button,high,2
-US-11,US,FR-16,As a visitor I want to see the author's first car and start its engine simulator so that I get to know his hobby,medium,2
-AC-18,AC,US-11,"Given the car section, When I press Start engine, Then the state changes to Engine running and the rev button is enabled and the tachometer needle moves",medium,2
-AC-19,AC,US-11,"Given the car section, When I read the page, Then the car photo has alt text and the licence plate is not readable",medium,2
-US-12,US,FR-17,As a visitor without a configured mail app I still want to contact the author,high,2
-AC-20,AC,US-12,"Given the contact section, When I press Write me an email, Then a Gmail compose page for the author's address opens in a new tab over HTTPS",high,2
-AC-21,AC,US-12,"Given the contact section, When I press Copy email address, Then the address is copied and a confirmation message appears in the selected language",high,2
+FR-16,FR,,Moments section: gallery of personal travel photos with country filter and a full-size viewer (lightbox) with captions in kk / ru / en,medium,3
+FR-17,FR,,"Interactive travel map (USA, Turkey & Russia): pins for visited cities; selecting a city with a photo shows the photo and caption and can open the full-size viewer; works in kk / ru / en",low,3
+US-11,US,FR-16,As a visitor I want to browse the author's favourite photos and read short stories about them so that I get to know his life and travels,medium,3
+AC-18,AC,US-11,"Given the Moments section, When I press the USA or Turkey filter, Then only matching photos are shown (5 or 2) and All shows all 7",medium,3
+AC-19,AC,US-11,"Given a photo in the gallery, When I click it, Then a dialog opens with the large photo and caption in the current language; arrow keys change the photo and Esc closes it and returns focus",medium,3
+US-12,US,FR-17,As a visitor I want to explore on a map where the author has been and see his photo from each place so that the site feels personal and engaging,low,3
+AC-20,AC,US-12,"Given the travel map, When I select a pin with a photo (mouse or keyboard) or switch between the USA and Turkey & Russia tabs, Then the photo and caption of that city are shown in the current language and Open photo opens the viewer",low,3
+AC-21,AC,US-11,"Given the Moments section, When I inspect the photos, Then every image has alt text in the current language and contains no EXIF/GPS metadata",medium,3
+FR-18,FR,,"Car section: story of the first car (Mercedes-Benz E550, bought for 1,530 USD) with photo, factory specifications and an engine simulator with a synthesised start sound and animations",medium,3
+FR-19,FR,,"Contact works without an installed mail client: web-mail link, copy-address button and a mailto fallback",high,3
+US-13,US,FR-18,As a visitor I want to see the author's first car and start its engine simulator so that I get to know his hobby,medium,3
+AC-22,AC,US-13,"Given the car section, When I press Start engine, Then the state changes to Engine running and the rev button is enabled and the tachometer needle moves; When I press Stop engine, Then it returns to Engine off",medium,3
+AC-23,AC,US-13,"Given the car section, When I inspect the photo, Then it has alt text in the current language and the licence plate is blurred",medium,3
+US-14,US,FR-19,As a visitor without a configured mail app I still want to contact the author,high,3
+AC-24,AC,US-14,"Given the contact section, When I press Write me an email, Then a Gmail compose page for the author's address opens in a new tab over HTTPS",high,3
+AC-25,AC,US-14,"Given the contact section, When I press Copy email address, Then the address is copied and a confirmation message appears in the selected language",high,3

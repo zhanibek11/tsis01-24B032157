@@ -26,7 +26,7 @@ with sync_playwright() as p:
         pg.click('[data-filter="turkey"]'); a=pg.locator(".mom-item:visible").count()
         pg.click('[data-filter="usa"]'); c=pg.locator(".mom-item:visible").count()
         pg.click('[data-filter="all"]'); d=pg.locator(".mom-item:visible").count()
-        rec(label+"-filter","filters Turkey / USA / All show 1 / 4 / 5 photos",(a,c,d)==(1,4,5),f"{a}/{c}/{d}")
+        rec(label+"-filter","filters Turkey / USA / All show 2 / 5 / 7 photos",(a,c,d)==(2,5,7),f"{a}/{c}/{d}")
         # lightbox
         pg.locator(".mom-card").nth(1).scroll_into_view_if_needed(); pg.locator(".mom-card").nth(1).click()
         rec(label+"-lb-open","lightbox opens (Chicago)",pg.locator("#lightbox").is_visible() and "chicago" in pg.text_content("#lb-place").lower())
@@ -39,7 +39,7 @@ with sync_playwright() as p:
         pg.evaluate("document.querySelector('[data-testid=lang-en]').click()")
         # map
         pg.locator("#travel-map").scroll_into_view_if_needed()
-        rec(label+"-map-draw","USA map drawn: 4 photo pins + 2 grey dots",pg.locator(".tm-pin").count()==4 and pg.locator(".tm-dot").count()==2,f"{pg.locator('.tm-pin').count()} pins, {pg.locator('.tm-dot').count()} dots")
+        rec(label+"-map-draw","USA map drawn: 5 photo pins + 1 grey dot",pg.locator(".tm-pin").count()==5 and pg.locator(".tm-dot").count()==1,f"{pg.locator('.tm-pin').count()} pins, {pg.locator('.tm-dot').count()} dots")
         pg.locator('.tm-pin[data-city="miami"]').click(force=True)
         rec(label+"-map-miami","click Miami pin -> Miami photo and caption","miami" in pg.text_content("#tm-place").lower() and "miami" in pg.get_attribute("#tm-img","src"),pg.text_content("#tm-place"))
         pg.wait_for_timeout(500); pg.screenshot(path=f"docs/evidence/map-usa-{label}.png")

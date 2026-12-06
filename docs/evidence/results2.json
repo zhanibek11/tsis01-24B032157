@@ -57,7 +57,7 @@
  ],
  "AC-12": [
   true,
-  "9 nav links visible in the open menu + lang buttons"
+  "10 nav links visible in the open menu + lang buttons"
  ],
  "AC-11": [
   true,
@@ -73,6 +73,6 @@
  ],
  "NFR-06": [
   true,
-  "total size of src/ = 1631 KB"
+  "total size of src/ = 1600 KB"
  ]
 }

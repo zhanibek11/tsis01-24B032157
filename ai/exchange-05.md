@@ -2,7 +2,7 @@
 id: 5
 date: 2026-12-06
 tool: Claude (claude.ai)
-model: Claude Sonnet 5.5 (as shown in the system information; verify in the app)
+model: Claude Sonnet 5.5
 stage: debugging
 ---
 ## Prompt summary
@@ -55,7 +55,7 @@ Diagnosis: the command was repeated from inside src, and macOS has python3 but n
 None in the code; user error in the terminal.
 
 ## Changes made
-(student to confirm: ran python3 -m http.server 8000 from the src folder)
+The author ran the site locally with `python3 -m http.server` from the `src` folder (as suggested in the response).
 
 ## Verification sources
 Terminal output pasted by the student.

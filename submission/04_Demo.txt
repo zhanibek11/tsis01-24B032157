@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24b032157.freedev.app/
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required (no login on the site)
+Known limitations: Language switching needs JavaScript. Kazakh text is AI-written and reviewed by the author only. The Al Pacino photo is third-party (source in LICENSES.md, licence not stated). Engine sound is synthesised. No teacher checkpoints took place. Firefox, Safari and Lighthouse were not tested.

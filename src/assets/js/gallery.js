@@ -20,7 +20,7 @@
   pills.forEach(function (b) { b.addEventListener("click", function () { applyFilter(b.getAttribute("data-filter")); }); });
 
   /* ---------- lightbox ---------- */
-  var lb = doc.getElementById("lightbox"), lbImg = doc.getElementById("lb-img");
+  var lb = doc.getElementById("lightbox"), lbImg = null, lbFig = lb.querySelector(".lb-fig"); // the <img> is created only while the lightbox is open (no empty src / alt in the static page)
   var lbPlace = doc.getElementById("lb-place"), lbTitle = doc.getElementById("lb-title");
   var lbText = doc.getElementById("lb-text"), lbCount = doc.getElementById("lb-count");
   var btnClose = doc.getElementById("lb-close"), btnPrev = doc.getElementById("lb-prev"), btnNext = doc.getElementById("lb-next");
@@ -30,6 +30,7 @@
   function render() {
     var list = visible(); if (current < 0 || current >= list.length) return;
     var li = list[current], img = li.querySelector("img"), spans = li.querySelectorAll(".mom-text span");
+    if (!lbImg) { lbImg = doc.createElement("img"); lbImg.id = "lb-img"; lbFig.insertBefore(lbImg, lbFig.firstChild); }
     lbImg.src = img.getAttribute("src");
     lbImg.alt = img.getAttribute("alt") || "";
     lbPlace.textContent = spans[0].textContent;
@@ -45,7 +46,7 @@
   }
   function closeLb() {
     if (lb.hidden) return;
-    lb.hidden = true; root.classList.remove("lb-open"); lbImg.removeAttribute("src"); current = -1;
+    lb.hidden = true; root.classList.remove("lb-open"); if (lbImg) { lbFig.removeChild(lbImg); lbImg = null; } current = -1;
     if (opener && opener.focus) opener.focus();
   }
   function step(d) { var n = visible().length; if (n < 2) return; current = (current + d + n) % n; render(); }

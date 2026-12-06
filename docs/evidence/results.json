@@ -31,9 +31,9 @@
  ],
  [
   "desktop-filter",
-  "filters Turkey / USA / All show 1 / 4 / 5 photos",
+  "filters Turkey / USA / All show 2 / 5 / 7 photos",
   true,
-  "1/4/5"
+  "2/5/7"
  ],
  [
   "desktop-lb-open",
@@ -73,9 +73,9 @@
  ],
  [
   "desktop-map-draw",
-  "USA map drawn: 4 photo pins + 2 grey dots",
+  "USA map drawn: 5 photo pins + 1 grey dot",
   true,
-  "4 pins, 2 dots"
+  "5 pins, 1 dots"
  ],
  [
   "desktop-map-miami",
@@ -157,9 +157,9 @@
  ],
  [
   "mobile-filter",
-  "filters Turkey / USA / All show 1 / 4 / 5 photos",
+  "filters Turkey / USA / All show 2 / 5 / 7 photos",
   true,
-  "1/4/5"
+  "2/5/7"
  ],
  [
   "mobile-lb-open",
@@ -199,9 +199,9 @@
  ],
  [
   "mobile-map-draw",
-  "USA map drawn: 4 photo pins + 2 grey dots",
+  "USA map drawn: 5 photo pins + 1 grey dot",
   true,
-  "4 pins, 2 dots"
+  "5 pins, 1 dots"
  ],
  [
   "mobile-map-miami",

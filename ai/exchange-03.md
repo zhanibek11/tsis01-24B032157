@@ -2,7 +2,7 @@
 id: 3
 date: 2026-12-06
 tool: Claude (claude.ai)
-model: Claude Sonnet 5.5 (as shown in the system information; verify in the app)
+model: Claude Sonnet 5.5
 stage: planning
 ---
 ## Prompt summary

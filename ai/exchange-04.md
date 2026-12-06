@@ -2,7 +2,7 @@
 id: 4
 date: 2026-12-06
 tool: Claude (claude.ai)
-model: Claude Sonnet 5.5 (as shown in the system information; verify in the app)
+model: Claude Sonnet 5.5
 stage: implementation
 ---
 ## Prompt summary
@@ -79,7 +79,7 @@ First complete version of src/: index.html, style.css, i18n.js, app.js, backgrou
 Browser check by the assistant found horizontal scrolling at 375 px (rotating photo ring and background blob); fixed with overflow clipping.
 
 ## Changes made
-(student to confirm: how src/ was committed and which screenshot was saved)
+Not recorded: how `src/` was committed and which screenshot was saved is visible in the Git history, not in this note.
 
 ## Verification sources
 Playwright checks by the assistant (language switching, html lang, data-section markers, alt text, no horizontal scroll). These are not the author's manual tests.

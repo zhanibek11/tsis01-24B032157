@@ -2,7 +2,7 @@
 id: 6
 date: 2026-12-06
 tool: Claude (claude.ai)
-model: Claude Sonnet 5.5 (as shown in the system information; verify in the app)
+model: Claude Sonnet 5.5
 stage: implementation
 ---
 ## Prompt summary
@@ -64,7 +64,7 @@ Cinematic inspiration section (film frame, scenes, spotlight), extra travel text
 The assistant could not verify who is in the photo and the photo is third-party: source and licence had to be filled in by the student. Mention of the father needs his agreement.
 
 ## Changes made
-(student to confirm: how the update was split into commits)
+Not recorded here; the commits are in the Git history.
 
 ## Verification sources
 Browser check of the new section on desktop and 375 px by the assistant.

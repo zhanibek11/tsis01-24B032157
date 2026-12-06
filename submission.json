@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B032157",
+  "full_name": "Kuanysh Zhanibek",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://24b032157.freedev.app/",
+  "repo_url": "https://github.com/zhanibek11/tsis01-24B032157",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Claude (claude.ai)",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,12 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Language switching needs JavaScript; without it the page stays in Kazakh",
+    "Kazakh text was written by AI and reviewed by the author, no native proofreader",
+    "The Al Pacino photo is third-party; its source page does not state a licence",
+    "Engine sound is synthesised in the browser (Web Audio), not a recording",
+    "No teacher checkpoints took place (see docs/08_checkpoints.md)",
+    "Firefox, Safari and Lighthouse were not tested"
+  ]
 }

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "AC-07",
+  "name": "activities mention swimming, football, boxing, travel",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "id": "AC-22a",
+  "name": "Start engine: state changes, rev enabled",
+  "ok": true,
+  "info": "'Engine off' -> 'Engine running'"
+ },
+ {
+  "id": "AC-22b",
+  "name": "Stop engine returns to off state, rev disabled",
+  "ok": true,
+  "info": "'Engine off'"
+ },
+ {
+  "id": "AC-23",
+  "name": "car photo has alt text mentioning blurred plate",
+  "ok": true,
+  "info": "Black Mercedes-Benz E550 seen from behind in a parking space in front of a red wooden lodg"
+ },
+ {
+  "id": "AC-24",
+  "name": "Gmail link: https, new tab, noopener, author's address",
+  "ok": true,
+  "info": "https://mail.google.com/mail/?view=cm&fs=1&to=janibekk042%40gmail.com&"
+ },
+ {
+  "id": "AC-25",
+  "name": "copy button puts the address in the clipboard and shows a message",
+  "ok": true,
+  "info": "'janibekk042@gmail.com' / 'Email address copied to the clipboard.'"
+ },
+ {
+  "id": "AC-24b",
+  "name": "mailto fallback link exists",
+  "ok": true,
+  "info": "mailto:janibekk042@gmail.com?subject=Hello%20from%20your%20website"
+ },
+ {
+  "id": "KEY",
+  "name": "60 Tab presses reach many controls and focus is visible",
+  "ok": true,
+  "info": "distinct=48 visible-focus-presses=54"
+ }
+]
