@@ -134,4 +134,16 @@
     });
     tilt.addEventListener("pointerleave", function () { img.style.transform = ""; });
   }
+
+  /* ---------- inspiration: moving spotlight on the film frame ---------- */
+  var spot = document.getElementById("spot");
+  if (spot && !reduce) {
+    var shot = spot.querySelector(".shot");
+    spot.addEventListener("pointermove", function (e) {
+      var r = shot.getBoundingClientRect();
+      shot.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+      shot.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+    });
+    spot.addEventListener("pointerleave", function () { shot.style.setProperty("--mx", "50%"); shot.style.setProperty("--my", "38%"); });
+  }
 })();
