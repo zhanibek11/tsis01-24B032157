@@ -1,16 +1,50 @@
 # Requirements baseline
 
+Source of truth for IDs: `docs/requirements.csv` (FR-01..FR-13, NFR-01..NFR-08, US-01..US-09, AC-01..AC-14).
+
 ## Target audience
+- Admissions committees of European master's programmes.
+- Recruiters and internship supervisors.
+- KBTU classmates and instructors.
+- Friends and viewers of the author's YouTube channel.
 
 ## User goals
+- Quickly understand who the author is, what he studies and what he has built.
+- Read the content in Kazakh, Russian or English.
+- Find a safe way to contact the author and open his projects.
 
 ## Scope
+A static, responsive, three-language personal website of Kuanysh Zhanibek (KBTU, Information Systems, year 3).
+Sections: intro, education, subjects, activities, projects, plans, contact, privacy.
+Hosting: InfinityFree free subdomain over HTTPS. No paid hosting or domain.
 
 ## Constraints
+- Individual work; AI-assisted ("vibe-coded") with Claude, with the full dialogue preserved in `ai/`.
+- Only free tools. Deadline: 6 December 2026, 23:59 (UTC+5).
+- Public repository: no secrets and no private data.
+- Automated checker markers: `data-testid` language buttons, `data-section` blocks, `<html lang>`, UTF-8, viewport, alt text.
 
 ## Risks
+| Risk | Mitigation |
+| --- | --- |
+| Very short time before the deadline | Static site without backend; strict priority order (core first, effects second) |
+| Incorrect Kazakh text | Self-review of every string; native speaker (the author) checks the deployed page |
+| Oversharing of personal data | Classification in `02_content_privacy.md`; NFR-04 |
+| Hosting limitations / downtime of InfinityFree | Backup of the source in GitHub; test after upload |
+| AI-fabricated facts | Only facts supplied by the author are published; every claim reviewed |
+| Heavy animation harming mobile performance | Particle count adapts to screen size; reduced-motion support |
 
 ## Exclusions
+- Authentication and private area (optional in the assignment, not implemented: `has_auth = false`).
+- Backend, database, contact form that stores data, analytics and cookies.
+- Grades, GPA, transcript, date of birth, phone, home address, student ID.
 
 ## Backlog and iterations
+| Priority | Item | Iteration |
+| --- | --- | --- |
+| 1 | FR-01, FR-02, FR-03..FR-10, all NFR except NFR-06 | 1 |
+| 2 | FR-11 remember language, FR-12 animated background, FR-13 theme toggle, NFR-06 performance | 2 |
 
+Iteration log (to be updated honestly after each real checkpoint with the teacher):
+- Iteration 1: baseline written on 6 Dec 2026 before code generation.
+- Iteration 2: effects and polish after the first working version. Changes after teacher checkpoints: see `08_checkpoints.md` (only real events are recorded).
