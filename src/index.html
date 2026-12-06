@@ -23,6 +23,7 @@
       <a href="#education" data-i18n="nav.education">Education</a>
       <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
       <a href="#activities" data-i18n="nav.activities">Activities</a>
+      <a href="#moments" data-i18n="nav.moments">Moments</a>
       <a href="#inspiration" data-i18n="nav.inspiration">Inspiration</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
       <a href="#plans" data-i18n="nav.plans">Plans</a>
@@ -119,6 +120,77 @@
     </div>
   </div>
 </section>
+
+<section id="moments" class="section" data-section="moments" aria-labelledby="mom-title">
+  <div class="wrap">
+    <header class="sec-head reveal"><h2 id="mom-title" data-i18n="mom.title">Favourite moments</h2><p data-i18n="mom.lead">Bright shots from my trips and life. Click a photo to open it full size.</p></header>
+
+    <div class="mom-filters reveal" role="group" data-i18n-aria="mom.filter.aria" aria-label="Filter photos by country">
+      <button type="button" class="pill" data-filter="all" aria-pressed="true" data-i18n="mom.f.all">All</button>
+      <button type="button" class="pill" data-filter="usa" aria-pressed="false" data-i18n="mom.f.usa">USA</button>
+      <button type="button" class="pill" data-filter="turkey" aria-pressed="false" data-i18n="mom.f.tr">Turkey</button>
+    </div>
+
+    <ul class="mom-grid" id="mom-grid">
+      <li class="mom-item reveal" data-country="usa" data-city="nyc">
+        <button type="button" class="mom-card" aria-haspopup="dialog">
+          <img src="assets/img/moments/nyc-times-square.jpg" width="900" height="1210" loading="lazy" alt="Times Square in New York at night with bright billboards, a red tour bus and crowds of people" data-i18n-alt="mom.1.alt">
+          <span class="mom-cap"><b data-i18n="mom.1.place">New York</b><span data-i18n="mom.1.title">Times Square at night</span></span>
+        </button>
+        <div class="mom-text" hidden><span data-i18n="mom.1.place">New York</span><span data-i18n="mom.1.title">Times Square at night</span><span data-i18n="mom.1.text">Giant screens, Broadway posters and crowds even late in the evening. Times Square is so bright that you forget it is night.</span></div>
+      </li>
+      <li class="mom-item reveal" data-country="usa" data-city="chicago">
+        <button type="button" class="mom-card" aria-haspopup="dialog">
+          <img src="assets/img/moments/chicago-river.jpg" width="900" height="1305" loading="lazy" alt="A young man in a cap and a dark jacket stands by a railing and looks at the Wrigley Building and the Michigan Avenue Bridge over the Chicago River" data-i18n-alt="mom.2.alt">
+          <span class="mom-cap"><b data-i18n="mom.2.place">Chicago</b><span data-i18n="mom.2.title">Along the Chicago River</span></span>
+        </button>
+        <div class="mom-text" hidden><span data-i18n="mom.2.place">Chicago</span><span data-i18n="mom.2.title">Along the Chicago River</span><span data-i18n="mom.2.text">A walk by the river under a cloudy sky: the Michigan Avenue Bridge and the white Wrigley Building with its clock tower.</span></div>
+      </li>
+      <li class="mom-item reveal" data-country="usa" data-city="la">
+        <button type="button" class="mom-card" aria-haspopup="dialog">
+          <img src="assets/img/moments/la-downtown.jpg" width="804" height="1426" loading="lazy" alt="A young man in a grey shirt stands by a railing on a sunny street in downtown Los Angeles, with a palm tree and old buildings behind him" data-i18n-alt="mom.3.alt">
+          <span class="mom-cap"><b data-i18n="mom.3.place">Los Angeles</b><span data-i18n="mom.3.title">Sunny downtown</span></span>
+        </button>
+        <div class="mom-text" hidden><span data-i18n="mom.3.place">Los Angeles</span><span data-i18n="mom.3.title">Sunny downtown</span><span data-i18n="mom.3.text">Palm trees, old stone buildings and a clear blue sky in downtown Los Angeles.</span></div>
+      </li>
+      <li class="mom-item reveal" data-country="turkey" data-city="istanbul">
+        <button type="button" class="mom-card" aria-haspopup="dialog">
+          <img src="assets/img/moments/istanbul-cat.jpg" width="900" height="1312" loading="lazy" alt="A young man in a dark jacket sits on a bench and pets a fluffy cat in front of an old stone wall covered with ivy" data-i18n-alt="mom.4.alt">
+          <span class="mom-cap"><b data-i18n="mom.4.place">Istanbul</b><span data-i18n="mom.4.title">A new friend in Istanbul</span></span>
+        </button>
+        <div class="mom-text" hidden><span data-i18n="mom.4.place">Istanbul</span><span data-i18n="mom.4.title">A new friend in Istanbul</span><span data-i18n="mom.4.text">A sunny break on a bench by the old city walls, petting a local cat. Street cats are part of Istanbul&#x27;s character.</span></div>
+      </li>
+    </ul>
+
+    <div class="glass game reveal" id="geo-game">
+      <div class="game-head">
+        <h3 data-i18n="game.title">Guess the city</h3>
+        <p class="muted" data-i18n="game.lead">Look at the photo and pick the city where it was taken.</p>
+      </div>
+      <div class="game-body">
+        <img id="game-img" src="assets/img/moments/nyc-times-square.jpg" width="900" height="1210" loading="lazy" alt="A mystery photo to guess" data-i18n-alt="game.img.alt">
+        <div class="game-panel">
+          <p class="game-meta"><span id="game-round"></span><span id="game-score"></span></p>
+          <div id="game-options" class="game-options" role="group" data-i18n-aria="game.opts.aria" aria-label="Answer options"></div>
+          <p id="game-feedback" class="game-feedback" role="status" aria-live="polite"></p>
+          <button type="button" id="game-next" class="btn primary" hidden></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+  <div class="lb-inner">
+    <button type="button" class="lb-btn lb-close" id="lb-close" data-i18n-aria="lb.close" aria-label="Close">&times;</button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" data-i18n-aria="lb.prev" aria-label="Previous photo">&#8249;</button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" data-i18n-aria="lb.next" aria-label="Next photo">&#8250;</button>
+    <figure class="lb-fig">
+      <img id="lb-img" src="" alt="">
+      <figcaption><p class="lb-place" id="lb-place"></p><h3 id="lb-title"></h3><p id="lb-text"></p><p class="lb-count" id="lb-count" aria-hidden="true"></p></figcaption>
+    </figure>
+  </div>
+</div>
 
 <section id="inspiration" class="section cinema-sec" data-section="inspiration" aria-labelledby="insp-title">
   <div class="wrap">
@@ -229,5 +301,6 @@
 <script src="assets/js/background.js"></script>
 <script src="assets/js/map.js"></script>
 <script src="assets/js/app.js"></script>
+<script src="assets/js/gallery.js"></script>
 </body>
 </html>

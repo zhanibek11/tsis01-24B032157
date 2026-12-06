@@ -35,6 +35,7 @@
     });
     if (window.EuropeMap) window.EuropeMap.setLang(dict);
     if (persist !== false) store("lang", lang);
+    document.dispatchEvent(new Event("langchange")); // lets gallery.js refresh dynamic text
   }
   Array.prototype.forEach.call(document.querySelectorAll(".lang-btn"), function (b) {
     b.addEventListener("click", function () { setLanguage(b.getAttribute("data-lang")); });
