@@ -1,0 +1,14 @@
+sequenceDiagram
+  actor V as Visitor
+  participant UI as Language buttons
+  participant App as app.js
+  participant I18n as i18n.js dictionaries
+  participant DOM as Page DOM
+  V->>UI: click RU (data-testid=lang-ru)
+  UI->>App: setLanguage("ru")
+  App->>I18n: get dictionary ru
+  I18n-->>App: texts
+  App->>DOM: replace [data-i18n] texts, title, meta description
+  App->>DOM: set html lang="ru"
+  App->>App: save language in localStorage (try/catch)
+  App-->>V: page fully in Russian

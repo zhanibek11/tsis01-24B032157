@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph Browser
+    HTML[index.html semantic sections]
+    CSS[style.css tokens + responsive]
+    APP[app.js navigation, theme, language]
+    I18N[i18n.js kk ru en]
+    BG[background.js canvas particles]
+  end
+  HTML --> CSS
+  HTML --> APP
+  APP --> I18N
+  APP --> BG
+  subgraph Hosting
+    IF[InfinityFree htdocs over HTTPS]
+  end
+  GH[(GitHub repo)] -- upload src/ --> IF
+  IF --> Browser
