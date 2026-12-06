@@ -1,5 +1,5 @@
-/* "Favourite moments": country filter, accessible lightbox (keyboard + swipe)
-   and the "Guess the city" mini-game. No dependencies, no inline styles. */
+/* "Favourite moments": country filter and accessible lightbox (keyboard + swipe).
+   No dependencies, no inline styles. */
 (function () {
   "use strict";
   var doc = document, root = doc.documentElement;
@@ -77,77 +77,15 @@
     if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1);
   });
 
-  /* ---------- guess-the-city game ---------- */
-  var game = doc.getElementById("geo-game");
-  var gImg = doc.getElementById("game-img"), gRound = doc.getElementById("game-round"), gScore = doc.getElementById("game-score");
-  var gOpts = doc.getElementById("game-options"), gFb = doc.getElementById("game-feedback"), gNext = doc.getElementById("game-next");
-  var photos = items.map(function (li, i) {
-    return { id: li.getAttribute("data-city"), src: li.querySelector("img").getAttribute("src"), n: i + 1 };
-  });
-  var order = [], round = 0, score = 0, answered = false, finished = false;
-
-  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
-  function cityName(p) { return t("mom." + p.n + ".place"); }
-  function start() { order = shuffle(photos.slice()); round = 0; score = 0; finished = false; show(); }
-  function show() {
-    answered = false; finished = false;
-    var p = order[round];
-    gImg.src = p.src; gImg.hidden = false;
-    gFb.textContent = ""; gFb.className = "game-feedback"; gNext.hidden = true;
-    gOpts.textContent = "";
-    shuffle(photos.slice()).forEach(function (q) {
-      var b = doc.createElement("button"); b.type = "button"; b.className = "opt"; b.textContent = cityName(q); b.setAttribute("data-id", q.id);
-      b.addEventListener("click", function () { pick(b, q); });
-      gOpts.appendChild(b);
-    });
-    labels();
-  }
-  function labels() {
-    if (finished) { gRound.textContent = ""; gScore.textContent = ""; return; }
-    gRound.textContent = t("game.round") + " " + (round + 1) + " / " + order.length;
-    gScore.textContent = t("game.score") + ": " + score;
-  }
-  function pick(btn, q) {
-    if (answered) return; answered = true;
-    var p = order[round], ok = q.id === p.id;
-    if (ok) score++;
-    all(".opt", gOpts).forEach(function (b) {
-      b.disabled = true;
-      if (b.getAttribute("data-id") === p.id) b.classList.add("right");
-      else if (b === btn) b.classList.add("wrong");
-    });
-    gFb.className = "game-feedback " + (ok ? "ok" : "bad");
-    gFb.textContent = ok ? t("game.ok") : t("game.bad") + " " + cityName(p);
-    gNext.textContent = round === order.length - 1 ? t("game.finish") : t("game.next");
-    gNext.hidden = false; gNext.focus(); labels();
-  }
-  function result() {
-    finished = true; gImg.hidden = true; gOpts.textContent = ""; gNext.hidden = true;
-    gFb.className = "game-feedback ok";
-    gFb.textContent = t("game.result") + " " + score + " / " + order.length;
-    var b = doc.createElement("button"); b.type = "button"; b.className = "btn ghost"; b.textContent = t("game.again");
-    b.addEventListener("click", start); gOpts.appendChild(b); b.focus(); labels();
-  }
-  gNext.addEventListener("click", function () { if (round === order.length - 1) result(); else { round++; show(); } });
-
   /* keep dynamic text in the chosen language */
-  doc.addEventListener("langchange", function () {
-    if (!lb.hidden) render();
-    if (finished) {
-      gFb.textContent = t("game.result") + " " + score + " / " + order.length;
-      var again = gOpts.querySelector("button"); if (again) again.textContent = t("game.again");
-    } else if (order.length) {
-      var p = order[round];
-      all(".opt", gOpts).forEach(function (b) {
-        var q = photos.filter(function (x) { return x.id === b.getAttribute("data-id"); })[0]; b.textContent = cityName(q);
-      });
-      if (answered) {
-        var ok = gFb.classList.contains("ok");
-        gFb.textContent = ok ? t("game.ok") : t("game.bad") + " " + cityName(p);
-        gNext.textContent = round === order.length - 1 ? t("game.finish") : t("game.next");
-      }
-      labels();
+  doc.addEventListener("langchange", function () { if (!lb.hidden) render(); });
+
+  /* small API used by travelmap.js */
+  window.MomentsGallery = {
+    open: function (cityId) {
+      applyFilter("all");
+      var li = grid.querySelector('.mom-item[data-city="' + cityId + '"]');
+      if (li) openAt(li);
     }
-  });
-  start();
+  };
 })();

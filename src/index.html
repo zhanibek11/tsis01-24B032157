@@ -153,6 +153,13 @@
         </button>
         <div class="mom-text" hidden><span data-i18n="mom.3.place">Los Angeles</span><span data-i18n="mom.3.title">Sunny downtown</span><span data-i18n="mom.3.text">Palm trees, old stone buildings and a clear blue sky in downtown Los Angeles.</span></div>
       </li>
+      <li class="mom-item reveal" data-country="usa" data-city="miami">
+        <button type="button" class="mom-card" aria-haspopup="dialog">
+          <img src="assets/img/moments/miami-ocean-drive.jpg" width="900" height="1600" loading="lazy" alt="A young man in a dark sports outfit stands in the street at night and looks up at the glowing blue neon sign of the Colony Hotel on Ocean Drive in Miami Beach" data-i18n-alt="mom.5.alt">
+          <span class="mom-cap"><b data-i18n="mom.5.place">Miami</b><span data-i18n="mom.5.title">Neon night on Ocean Drive</span></span>
+        </button>
+        <div class="mom-text" hidden><span data-i18n="mom.5.place">Miami</span><span data-i18n="mom.5.title">Neon night on Ocean Drive</span><span data-i18n="mom.5.text">The Art Deco Colony Hotel glowing in blue neon on Ocean Drive in South Beach. Miami comes alive after dark.</span></div>
+      </li>
       <li class="mom-item reveal" data-country="turkey" data-city="istanbul">
         <button type="button" class="mom-card" aria-haspopup="dialog">
           <img src="assets/img/moments/istanbul-cat.jpg" width="900" height="1312" loading="lazy" alt="A young man in a dark jacket sits on a bench and pets a fluffy cat in front of an old stone wall covered with ivy" data-i18n-alt="mom.4.alt">
@@ -162,19 +169,26 @@
       </li>
     </ul>
 
-    <div class="glass game reveal" id="geo-game">
-      <div class="game-head">
-        <h3 data-i18n="game.title">Guess the city</h3>
-        <p class="muted" data-i18n="game.lead">Look at the photo and pick the city where it was taken.</p>
-      </div>
-      <div class="game-body">
-        <img id="game-img" src="assets/img/moments/nyc-times-square.jpg" width="900" height="1210" loading="lazy" alt="A mystery photo to guess" data-i18n-alt="game.img.alt">
-        <div class="game-panel">
-          <p class="game-meta"><span id="game-round"></span><span id="game-score"></span></p>
-          <div id="game-options" class="game-options" role="group" data-i18n-aria="game.opts.aria" aria-label="Answer options"></div>
-          <p id="game-feedback" class="game-feedback" role="status" aria-live="polite"></p>
-          <button type="button" id="game-next" class="btn primary" hidden></button>
+    <div class="glass tmap reveal" id="travel-map">
+      <div class="tm-head">
+        <h3 data-i18n="map.title">Places I have been</h3>
+        <p class="muted" data-i18n="map.lead">Choose a glowing pin to see my photo from that city. Grey dots are other places I have visited.</p>
+        <div class="tm-tabs" role="group" data-i18n-aria="map.tabs.aria" aria-label="Map region">
+          <button type="button" class="pill" data-region="usa" aria-pressed="true" data-i18n="map.tab.usa">USA</button>
+          <button type="button" class="pill" data-region="eu" aria-pressed="false" data-i18n="map.tab.eu">Turkey &amp; Russia</button>
         </div>
+      </div>
+      <div class="tm-body">
+        <div class="tm-map" id="tm-map" role="group" data-i18n-aria="map.aria" aria-label="Interactive map of the cities I have visited"></div>
+        <figure class="tm-panel" id="tm-panel">
+          <img id="tm-img" src="assets/img/moments/nyc-times-square.jpg" width="900" height="1210" alt="Times Square in New York at night with bright billboards, a red tour bus and crowds of people">
+          <figcaption aria-live="polite">
+            <p class="tm-place" id="tm-place"></p>
+            <h4 id="tm-title"></h4>
+            <p id="tm-text"></p>
+            <button type="button" class="btn ghost" id="tm-open" data-i18n="map.open">Open photo</button>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </div>
@@ -302,5 +316,6 @@
 <script src="assets/js/map.js"></script>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/gallery.js"></script>
+<script src="assets/js/travelmap.js"></script>
 </body>
 </html>
